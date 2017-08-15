@@ -19,12 +19,12 @@ You will be directed to the profile page.
 >A user searches for list of domain objects that match a criteria, e.g., search for movies with a title, search for events around boston, search for restaurants near me, etc.
 
 ### Steps
-On the home page, type in any book name and click Search. You will be presented with a list of books that match with your search query.
+- On the home page, type in any book name and click Search. You will be presented with a list of books that match with your search query.
 ---
 >A user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc.
 
-### Steps
-On the search results page, click on any of the displayed book titles. You will be directed to a page displaying all the details of the book.
+### Steps    
+- On the search results page, click on any of the displayed book titles. You will be directed to a page displaying all the details of the book.
 ---
 >A user views all domain objects related to the user, e.g., a critic sees all their movie reviews listed in their profile page, a buyer sees all orders and/or items listed in their profile page, etc.
 
