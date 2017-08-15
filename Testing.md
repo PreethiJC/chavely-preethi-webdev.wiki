@@ -1,5 +1,6 @@
 ## GitHub Repository
 The code for the project resides in this [GitHub Repository](https://github.com/PreethiJC/Athenaeum)
+---
 ## Admin User Credentials:
 - username: alice
 - password: alice
